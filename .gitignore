@@ -1,0 +1,11 @@
+node_modules
+.wrangler
+.turbo
+.dev.vars
+.env
+.env.*
+dist
+.output
+.nitro
+.tanstack
+.DS_Store

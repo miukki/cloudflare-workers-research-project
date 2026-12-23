@@ -1,0 +1,8 @@
+{
+  "tasks": {
+    "test": {},
+    "lint": {},
+    "dev": { "cache": false, "persistent": true },
+    "deploy": { "dependsOn": ["test", "lint"], "cache": false }
+  }
+}

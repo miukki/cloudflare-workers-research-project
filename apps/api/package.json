@@ -1,0 +1,24 @@
+{
+	"name": "api",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"test": "vitest run",
+		"cf-typegen": "wrangler types",
+		"lint": "biome check ."
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-plugin": "^1.4.3",
+		"@types/node": "^26.6.12",
+		"drizzle-kit": "^0.31.11",
+		"typescript": "^5.5.2",
+		"vitest": "~5.0.3",
+		"wrangler": "^4.176.1"
+	},
+	"dependencies": {
+		"@care/db": "workspace:*",
+		"drizzle-orm": "^0.45.4"
+	}
+}
